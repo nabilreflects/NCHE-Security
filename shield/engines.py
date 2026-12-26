@@ -102,7 +102,11 @@ class Brand(Engine):
         return result([], 0)
 
 
+# A threatened loss coupled with an instruction carries more weight than a reminder.
+LOSS = r"\b(?:disconnect(?:ed|ion)?|cut[ -]?off|suspension|deactivat(?:e|ed|ion)|block(?:ed|ing)?|freeze|termination|penalt(?:y|ies))\b"
+DEMAND = r"\b(?:pay now|pay immediately|click|tap|verify|update|submit|confirm|call now|contact immediately|pay (?:at|via|using)|make payment|follow the link)\b"
 RULES = (
+    (LOSS + r".{0,110}" + DEMAND + "|" + DEMAND + r".{0,110}" + LOSS, "Demand linked to a threatened loss", 2.2),
     (r"\b(urgent|immediately|today only|right now|within \d+ minutes|act now)\b", "Urgency", 1.2),
     (r"\b(secret|confidential|between us|tell nobody|do not tell|don't tell)\b", "Secrecy", 1.6),
     (r"\b(send|pay|buy|purchase|transfer|need|demand|wire)\b.{0,60}\b(gift cards?|crypto|bitcoin|wire|money|funds)\b|\bwire transfer\b", "Payment demand", 2.6),
@@ -124,7 +128,7 @@ class Message(Engine):
         original = " ".join(unicodedata.normalize("NFKC",input.text).casefold().split())
         text = re.sub(r"[a-z0-9@]+", lambda m: m[0].translate(str.maketrans("01@","oia"))
                       if re.search("[a-z]",m[0]) else m[0],original)
-        text = re.sub(r"\b(never|do not|don't) (share|send|give|tell|provide|forward)\b","avoid",text)
+        text, advice = re.subn(r"\b(never|do not|don't) (share|send|give|tell|provide|forward|click|tap|verify|confirm)\b","",text)
         text = re.sub(r"\bwire transfer (completed|received|posted)\b","transaction completed",text)
         hits = [(r,w) for pattern,r,w in RULES if re.search(pattern,text)]
         reasons = [r for r,_ in hits]
@@ -135,8 +139,8 @@ class Message(Engine):
         if margin > 0.12:
             reasons.append("Text classifier flagged wording")
         score = sum(w if w>=2 else w*.18 for _,w in hits)
-        if not any(w>=2 for _,w in hits) and re.search(
-                r"\b(no action|official app|number on your card|avoid|outage|delivery app|reschedule)\b",text):
+        if not any(w>=2 for _,w in hits) and (advice or re.search(
+                r"\b(no action|official app|number on your card|avoid (?:sharing|sending|giving|disclosing)|outage|delivery app|reschedule)\b",text)):
             score -= 1.5
             # Treat classifier-only hits in explicit safety advice as weak evidence.
             if "Text classifier flagged wording" in reasons:

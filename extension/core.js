@@ -62,12 +62,14 @@ const Shield = (() => {
     for(const [w,n] of bag){const [idf,weight]=m.words[w];norm+=(idf*n)**2;dot+=idf*n*weight;}
     const margin=Math.max(-3,Math.min(3,m.bias+dot/(Math.sqrt(norm)||1)));
     let text=original.replace(/[a-z0-9@]+/g,t=>/[a-z]/.test(t)?t.replace(/[01@]/g,c=>({"0":"o","1":"i","@":"a"})[c]):t);
-    text=text.replace(/\b(never|do not|don't) (share|send|give|tell|provide|forward)\b/g,"avoid")
+    const advice=/\b(never|do not|don't) (share|send|give|tell|provide|forward|click|tap|verify|confirm)\b/g;
+    const protective=Boolean(text.match(advice));
+    text=text.replace(advice,"")
       .replace(/\bwire transfer (completed|received|posted)\b/g,"transaction completed");
     const factors=m.rules.filter(([pattern])=>new RegExp(pattern).test(text)).map(([,label,w])=>[label,w>=2?w:w*.18]);
     if(/\b(manda dinero|env[ií]ame el c[oó]digo|paga con (?:bitcoin|criptomonedas)|pay with btc|(?:pass along|relay).{0,26}(?:passcode|access digits))\b/.test(text))
       factors.push(["Payment or access request",2.8]);
-    if(!factors.some(([,w])=>w>=2)&&/\b(no action|official app|number on your card|avoid|outage|delivery app|reschedule)\b/.test(text))factors.push(["Protective wording",-1.5]);
+    if(!factors.some(([,w])=>w>=2)&&(protective||/\b(no action|official app|number on your card|avoid (?:sharing|sending|giving|disclosing)|outage|delivery app|reschedule)\b/.test(text)))factors.push(["Protective wording",-1.5]);
     factors.push(["Learned wording patterns",margin]);
     const score=m.prior+factors.reduce((sum,[,w])=>sum+w,0);
     const predict=x=>1/(1+Math.exp(-(m.slope*x+m.intercept)));

@@ -1,3 +1,5 @@
+> Historical baseline. See [current evaluation](FINAL.md) and [test results](CHECK.md) for the revised scanner.
+
 # NCHE Security verification
 
 Windows, Python 3.12, portable text model, shadow mode. See TESTS.txt for pytest output. The reporting tests include log checks for synthetic message content, handles, contact address, credentials, invitation and code. These checks do not certify all possible logs.

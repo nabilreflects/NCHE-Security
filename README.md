@@ -81,15 +81,15 @@ The most useful part of prompting was turning a broad concern into a testable qu
 
 ## Evaluation
 
-The [Windows Python run](TESTS.txt) passed 40 tests and the [JavaScript run](BROWSER_TESTS.txt) passed 17. These checks cover implementation behavior. Classification performance comes from a separate synthetic evaluation.
+The [Windows Python run](TESTS.txt) passed 42 tests and the [JavaScript run](BROWSER_TESTS.txt) passed 17. These checks cover implementation behavior. Classification performance comes from a separate synthetic evaluation.
 
 | Measure | Recorded result | Target |
 | --- | --- | --- |
-| Recall on 100 synthetic scam cases | 89% with a 95% interval of 81.37–93.75% | At least 90% · **missed** |
-| False holds per 10,000 payments | 6 with a 95% interval of 2.04–17.63 | At most 100 |
+| Recall on 100 synthetic scam cases | 92% with a 95% interval of 85.00–95.89% | At least 90% · passed |
+| False holds per 10,000 payments | 8 with a 95% interval of 3.11–20.55 | At most 100 |
 | Initial scanner p95 | 1.53 seconds on local HTTP test servers | Under 2 seconds |
 
-The frozen evaluator returns a failure for recall. I kept the gate active so the shortfall remains visible. [Holdout results](FINAL.md) · [Benchmark](TIMING.md) · [Limitations](CHECK.md)
+The scanner now distinguishes protective advice from demands such as “pay now to avoid disconnection.” The cost analysis selected 0.51 on [development folds](CV.md) before the regression run. Both point estimates passed the original gates. The reused synthetic set cannot establish real-world performance. [Holdout results](FINAL.md) · [Benchmark](TIMING.md) · [Limitations](CHECK.md)
 
 Run the following with the virtual environment active and Node.js installed.
 

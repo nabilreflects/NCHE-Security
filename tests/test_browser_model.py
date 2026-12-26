@@ -9,7 +9,8 @@ from shield.training import train,logit
 
 @pytest.mark.skipif(not shutil.which("node"),reason="Node.js required for browser model parity")
 def test_browser_parity() -> None:
-    messages=["Please meet at the library","Never share your code.","Share your code immediately.",
+    messages=["Pay now to avoid disconnection", "Avoid sharing your PIN.", "Never send money.",
+              "Please meet at the library","Never share your code.","Share your code immediately.",
               "My son needs bail. Send gift cards now.","Your account is locked, pay bitcoin right now."]
     async def expected() -> list[float]:
         engines,cal=await train()

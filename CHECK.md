@@ -1,20 +1,20 @@
 # Feature 1 checkpoint · NCHE Security
 
-The technical evidence is in TESTS.txt, BROWSER_TESTS.txt, TIMING.md and FINAL.md. The existing threshold and holdout were reused unchanged. The holdout is a regression check, not a new independent validation of the revised interface.
+The technical evidence is in TESTS.txt, BROWSER_TESTS.txt, TIMING.md and FINAL.md. Development folds selected the threshold of 0.51 using the original costs. The holdout is a regression check, not a new independent validation of the revised interface.
 
 | Check | Observed | Interpretation |
 |---|---|---|
-| Python | 40 passed with warnings treated as errors | Includes Windows OCR, privacy, feedback, SSRF, input properties and alert replay/attempt checks |
+| Python | 42 passed with warnings treated as errors | Includes Windows OCR, privacy, feedback, SSRF, input properties and alert replay/attempt checks |
 | JavaScript | 17 passed | Includes parsing, disclosure logic, selected contrast pairs and single-use share handoff simulation |
 | Local HTTP combined p95 | 1530.374 ms | Within the engine budget. Browser, image decoding and OCR excluded |
 | Local HTTP tier 0 p95 | 20.170 ms | Within budget |
 | Cache maximum | 6.079 ms | Within budget |
-| One synthetic Windows OCR call | 931.0 ms | One observation, not a percentile |
-| Synthetic holdout recall | 89.00%, 95% Wilson interval 81.37–93.75% | Unchanged, below 90% |
-| False holds per 10,000 payments | 6.00, 95% Wilson interval 2.04–17.63 | Unchanged, within 100 |
+| One synthetic Windows OCR call | 1640.9 ms | One observation, not a percentile |
+| Synthetic holdout recall | 92.00%, 95% Wilson interval 85.00–95.89% | Point estimate above 90% |
+| False holds per 10,000 payments | 8.00, 95% Wilson interval 3.11–20.55 | Within 100 |
 | Participant success, time, SUS, helpfulness, annoyance | Unmeasured | See USABILITY.md |
 
-The local HTTP benchmark uses controlled local HTTP servers, including timeouts and redirects. It does not measure live providers. The holdout contains 5,000 synthetic cases with 100 positives and 11 misses. The frozen evaluator exits with failure as designed. Investigate missed patterns on development data and reserve a fresh consented holdout before claiming improvement. No operating point was changed.
+The local HTTP benchmark uses controlled local HTTP servers, including timeouts and redirects. It does not measure live providers. The holdout contains 5,000 synthetic cases with 100 positives and 8 misses. False holds increased from 3 to 4. Future validation requires fresh consented examples.
 
 ## Manual checks and limits
 

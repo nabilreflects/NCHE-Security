@@ -4,3 +4,7 @@ python -m pytest -q -s -W error --tb=short
 .........Synthetic Windows OCR 931.0 ms
 .............................
 40 passed in 23.64s
+
+Linux verification with pytest 8
+python -m pytest -q -W error --tb=short
+39 passed, 1 skipped in 8.22s (Windows OCR only)

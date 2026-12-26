@@ -1,0 +1,25 @@
+✔ four distinct complaint patterns (5.307449ms)
+✔ sales and rating cannot erase repeated non-delivery (0.308268ms)
+✔ a single sizing issue does not establish a scam (0.118419ms)
+✔ deduplication, protective contexts, refund and replacement (0.171021ms)
+✔ one complaint with multiple tags counts once (0.149497ms)
+✔ empty and short pages are inconclusive (0.157322ms)
+✔ sparse evidence, boilerplate and promotion alone never high (0.107032ms)
+✔ model validates length and distinguishes warnings from requests (3.022709ms)
+✔ manifest grants no background, storage or persistent site permissions (0.416817ms)
+✔ read only displayed elements, no whole-page text or hidden review (1.899156ms)
+✔ visible rating removes duplicate reviews and ignores unknown stars (0.325729ms)
+✔ one field preserves message content and recognizes links (5.930841ms)
+✔ the card never treats missing or pending evidence as complete (1.177556ms)
+✔ contrast checks on the answer, primary button, hint and danger card (0.491576ms)
+✔ share handoff consumes once and keeps text out of URLs (8.854922ms)
+✔ tracking parameters do not mask repeat reports (3.862476ms)
+✔ match wording only on the selected platform (0.29481ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 222.042684

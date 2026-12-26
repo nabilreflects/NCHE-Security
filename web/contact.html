@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trusted contact · NCHE Security</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/contact.js" defer></script></head>
+<body><main class="wrap"><a href="/">← NCHE Security</a><h1>Trusted contact</h1>
+<p class="warn">Never read this code to anyone who calls you.</p>
+<form id="decision"><h2>Respond to an alert</h2>
+<p>Call the member using a number you already know. Your decision never releases funds.</p>
+<label>Alert reference<input name="reference" required autocomplete="off"></label>
+<label>Six-digit code<input name="code" required inputmode="numeric" pattern="[0-9]{6}" autocomplete="off"></label>
+<label><input type="checkbox" name="spoke"> I spoke directly with the member.</label>
+<div class="row"><button value="approve">Approve</button><button value="deny">Deny</button><button value="STOP">STOP alerts</button></div>
+<output role="status"></output></form>
+<form id="consent"><h2>Confirm an invitation</h2><p>Opt in to receive payment risk alerts. Reply STOP through the configured provider or ask the member to remove you at any time.</p>
+<label>Invitation token<input name="token" required autocomplete="off"></label>
+<div class="row"><button value="yes">I consent</button><button value="no">Decline</button></div><output role="status"></output></form></main></body></html>

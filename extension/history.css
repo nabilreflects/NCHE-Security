@@ -1,0 +1,18 @@
+.lh-history{background:#f5f8f3;color:#123c2c;border-radius:13px;padding:16px;margin:16px 0;font:15px/1.46 "Segoe UI",sans-serif;overflow-wrap:anywhere;letter-spacing:normal}
+.lh-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;font-size:17px}
+.lh-history small,.shield .lh-history p{display:block;font-size:13px;color:#466054;line-height:1.5;margin:4px 0 9px}
+.lh-history button,.shield .lh-history button{cursor:pointer;border:0;border-radius:8px;font-size:14px;min-height:42px;padding:8px 11px;color:#154a32;background:#e0eee4;font-weight:650;letter-spacing:normal}
+.lh-history button.lh-file,.shield .lh-history button.lh-file{background:#134932;color:white}
+.lh-history button:hover,.shield .lh-history button:hover{text-decoration:underline;color:#093623}
+.lh-history button:disabled{opacity:.65}
+.lh-history select,#analysis select,#history select{box-sizing:border-box;width:100%;height:44px;margin:6px 0;padding:7px;font:15px "Segoe UI",sans-serif;border:1px solid #6a8a78;background:white;color:#113625;border-radius:7px}
+.lh-history .lh-entry{border-left:4px solid #176146;margin:8px 0;padding:8px 10px;background:#deefe4;border-radius:6px}
+.lh-entry small{margin:2px 0 0}
+.lh-history .lh-bad{color:#761632;border-color:#801b38;background:#f9e8ed}
+.lh-history .lh-bad small{color:#753049}
+.lh-history .lh-alert{background:#731634;color:white;border-radius:6px;padding:8px 10px;margin-top:10px;font-weight:bold}
+.lh-history details,.lh-history summary{color:#173e2e;margin:9px 0;cursor:pointer}
+.lh-status:not(:empty){font-weight:bold;padding:9px 0}
+.lh-form button{margin-right:6px}
+.lh-history [hidden]{display:none!important}
+.lh-history .lh-connect{width:100%}

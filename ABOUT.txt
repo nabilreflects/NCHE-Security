@@ -1,0 +1,1 @@
+NCHE Security is a Python and FastAPI scam scanner with a Chrome extension for shopping reviews, messages and links. Nche means protection or guarding in Igbo. Built through iterative AI prompting, synthetic testing and explainable risk analysis.

@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Member tools · NCHE Security</title>
+<link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/member.js"></script></head>
+<body><main class="wrap"><a href="/">← NCHE Security</a>
+<h1>Member tools</h1><p>Local review only. No funds move here. Your access key stays in this tab.</p>
+<label>Member access key<input autocomplete="off" type="password" id="key"></label>
+<form id="signals" autocomplete="off"><h2>Private report & payment review</h2>
+<label>Link<input name="url" maxlength="2048"></label><label>Message<textarea name="text" maxlength="5000"></textarea></label>
+<label>Phone including country code<input name="phone" placeholder="+1…"></label><label>Payment handle<input name="handle"></label>
+<label>Registrar, if known<input name="registrar"></label>
+<p>Reports stay in this service. Nothing is sent to the bank or government.</p>
+<button value="reports">Record a scam report</button>
+<button value="packet">Show history and download private packet</button>
+<button value="appeals">Request review of these indicators</button>
+<h3>Check a pending payment</h3><label>Amount in USD<input type="number" min="0" step=".01" name="amount"></label>
+<label>Type <select name="kind"><option>bank</option><option>wire</option><option>gift card</option><option>crypto ATM</option><option>card</option></select></label>
+<label><input name="first" type="checkbox"> First payment to this recipient</label>
+<p>Reviewing contacts the scan server. In active mode it may notify confirmed contacts. Only scan consented targets.</p>
+<button value="payments">Review payment</button><output role="status"></output></form>
+<form id="contacts" autocomplete="off"><h2>Trusted contacts</h2>
+<p>Invite only someone who agreed to receive a request. Keep the returned contact ID for removal.</p>
+<label>Email address<input name="email"></label><button value="contacts">Invite by email</button>
+<label>Contact ID<input name="id"></label><button value="remove">Remove contact</button>
+<output role="status"></output></form></main></body></html>

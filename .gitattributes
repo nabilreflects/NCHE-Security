@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.csv -text
+demo/index.html linguist-generated=true
+extension/model.json linguist-generated=true

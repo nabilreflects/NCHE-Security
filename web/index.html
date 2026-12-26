@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NCHE Security</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/check.css"><link rel="manifest" href="/assets/manifest.webmanifest"><link rel="icon" href="/assets/mark.svg"><script defer src="/assets/check.js"></script><link rel="stylesheet" href="/practice/history.css"><script defer src="/practice/history.js"></script><script defer src="/assets/app.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mark" viewBox="0 0 24 24"><path d="M12 2 3 5.8V12c0 4.3 4.5 8.5 9 10 4.5-1.5 9-5.7 9-10V5.8Z"/><path d="m8.5 11.8 2.5 2.5 5-5"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="chain" viewBox="0 0 24 24"><path d="m9 15 6-6m-5-2 3-3a5 5 0 0 1 7 7l-3 3m-3 3-3 3a5 5 0 0 1-7-7l3-3"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M6 3h12q3 0 3 3v10q0 3-3 3H8l-5 3V6q0-3 3-3Z M8 9h8M8 13h5"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v1"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="m10 4 2.3 6.7L19 13l-6.7 2.3L10 22l-2.3-6.7L1 13l6.7-2.3ZM19 2v6m-3-3h6"/></symbol>
+</svg>
+<header><nav class="wrap">
+<strong><svg><use href="#mark"/></svg>NCHE Security</strong>
+<button id="large" aria-pressed="false" type="button">Large text</button></nav></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow">SCAM SCANNER</div>
+<h1>Check before you <em>pay.</em></h1>
+<p>Check a message, link or screenshot.</p></div>
+<svg class="radar" viewBox="0 0 330 220" aria-hidden="true">
+<defs>
+<linearGradient id="glass" x2="0.8" y2="1"><stop stop-color="#34e8c5" stop-opacity=".55"/><stop offset="1" stop-color="#0b504e" stop-opacity=".28"/></linearGradient>
+<linearGradient id="beam"><stop stop-color="#62ffda" stop-opacity=".01"/><stop offset="1" stop-color="#62ffda" stop-opacity=".22"/></linearGradient>
+</defs>
+<g transform="translate(170 110)">
+<g stroke="#44cfc1" opacity=".27" stroke-width=".9">
+<circle r="100" stroke-dasharray="1 6" stroke-width="3"/><circle r="86"/><circle r="67"/><circle r="48"/>
+<path d="M-145 0H145M0-106V106M-70-70 70 70M-70 70 70-70" stroke-dasharray="3 5"/>
+</g>
+<path d="M0 0 12-85A86 86 0 0 1 78-36Z" fill="url(#beam)" stroke="none"/>
+<path d="M0 0 78-36" stroke="#57dfc7" opacity=".7"/>
+<g class="lights"><circle cx="78" cy="-36" r="3"/><circle cx="-58" cy="-34" r="3"/><circle cx="-61" cy="61" r="2"/><circle cx="40" cy="54" r="2.5"/></g>
+<path d="M0-45 38-30V-4Q38 27 0 46Q-38 27-38-4V-30Z" fill="url(#glass)" stroke="#58e5c7" stroke-width="2"/>
+<path d="M0-38 31-25V-4Q31 21 0 38Q-31 21-31-4V-25Z" stroke="#77ffe2" opacity=".4"/>
+<path d="m-14-1 10 10 20-21" stroke="#acffeb" stroke-width="5" class="glow"/>
+</g></svg>
+</section>
+<form id="scanner" autocomplete="off" novalidate>
+<label for="message">Message or website</label>
+<textarea id="message" rows="3" maxlength="5000" spellcheck="false" autocorrect="off" placeholder="Paste a message or link here" aria-describedby="hint"></textarea>
+<input type="file" hidden id="picture" accept="image/png,image/jpeg,image/webp" aria-label="Choose screenshot">
+<div class="tools">
+<button type="button" id="paste"><svg aria-hidden="true"><use href="#chat"/></svg>Paste</button>
+<button type="button" id="screen"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m4 17 5-5 3 3 4-5 5 6"/><circle cx="9" cy="9" r="1"/></svg>Screenshot</button>
+<button type="submit" id="submit"><svg aria-hidden="true"><use href="#zoom"/></svg>Check</button>
+</div>
+<small id="hint">Pasting starts a check. Remove names and private codes first.</small>
+<div id="status" role="status"></div><div id="error" role="alert"></div>
+</form>
+<section id="results" hidden aria-labelledby="verdict" tabindex="-1">
+<div class="answer" aria-live="polite" aria-atomic="true">
+<h2 id="verdict"></h2><p id="reason"></p><p id="action"></p>
+</div>
+<div class="under">
+<details id="why"><summary>Why?</summary>
+<ul id="evidence"></ul><small id="phase"></small>
+<details id="technical"><summary>Details</summary><p id="stats"></p><div id="list"></div></details>
+<div id="history"></div>
+<div class="feedback"><label for="annoyance">If this was a false alarm, how annoying was it?</label>
+<select id="annoyance"><option value="">Skip this rating</option><option value="1">1 · Not annoying</option><option>2</option><option>3</option><option>4</option><option value="5">5 · Very annoying</option></select>
+<p>Was this helpful?</p><button type="button" id="yes">Yes</button><button type="button" id="no">No</button><small role="status" id="thanks"></small></div>
+</details>
+<div class="tools"><button id="voice" type="button">Read aloud</button><button id="again" type="button">New check</button></div>
+</div></section>
+<details id="privacy"><summary>How your check works</summary>
+<p>On this local site, messages and screenshots are read on this computer. A screenshot may be misread. You can edit the text and check again.</p>
+<p>Only a link entered on its own gets a website check. The full service may contact that site and reputation providers. The offline demo blocks outside connections. This page never opens the link for you.</p>
+<p>The scanner keeps a digital fingerprint and results. Feedback saves only totals by answer and rating. Opening Why? checks past reports using a match fingerprint and a browser ID.</p>
+<p>On supported devices, install NCHE Security from your browser and choose it from Share. Otherwise use Paste or Screenshot.</p>
+</details>
+<p class="meaning"><b>Nche</b> is Igbo for protection or guarding.</p>
+<footer><a href="/practice/demo.html">Shopping demo</a><a href="/assets/member.html">Member tools</a><a href="/assets/contact.html">Trusted contact</a></footer>
+</main></body></html>
+

@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Practice storefront · NCHE Security</title><link rel="stylesheet" href="panel.css"><script src="core.js" defer></script><script src="extract.js" defer></script><link rel="stylesheet" href="history.css"><script src="history.js" defer></script><script src="panel.js" defer></script><link rel="stylesheet" href="demo.css"><script src="demo.js" defer></script></head>
+<body>
+<header><div class="wrap"><strong><span class="dot"></span>NCHE SECURITY</strong><span>Fictional store · No purchases</span></div></header>
+<main class="wrap"><div class="store">
+<div class="mast"><b>Fieldway<span>.</span></b><span>Footwear &nbsp; / &nbsp; Everyday</span></div>
+<section class="product">
+<figure><img src="shoe.png" width="1254" height="1254" alt="Pine green suede sneakers with cream laces and gum soles"><figcaption>AI-generated product image</figcaption></figure>
+<div class="item"><div data-ad id="pitch">TODAY ONLY</div>
+<h1>Ridge Runner</h1>
+<div class="color"><i></i> Pine green / Sand</div>
+<p class="price">$49 <s>$129</s></p>
+<div class="rating" aria-label="4.9 out of 5 stars"><span aria-hidden="true">★★★★★</span> <b>4.9 / 5</b></div>
+<div class="sales" data-sales>12,480 pairs sold</div>
+<p class="copy">Light suede, cushioned soles and breathable mesh for the everyday commute.</p>
+<p class="disabled">Practice listing · Checkout disabled</p></div>
+</section>
+<section class="reviews">
+<div class="heading"><h2>Buyer reviews</h2><label>Scenario <select id="scenario"><option value="problem">Risky seller</option><option value="resolved">Resolved issues</option><option value="sparse">Limited reviews</option></select></label></div>
+<p class="sub">Synthetic examples. Switch scenarios and scan again to compare.</p>
+<div id="comments"></div></section></div>
+<div class="side"><aside class="shield" data-shield-ui aria-label="NCHE Security">
+<div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6Z"/><path d="m8 12 3 3 5-6"/></svg>NCHE Security</div>
+<div class="switch"><button id="pageTab" aria-pressed="true">Page reviews</button><button id="messageTab" aria-pressed="false">Message or call</button></div>
+<section id="pagePane"><p>Check customer complaints behind the star rating and sales claims.</p><button class="primary" id="readPage">Scan this page</button></section>
+<section id="messagePane" hidden><label for="excerpt">Paste a message or call transcript</label>
+<textarea id="excerpt" rows="4" maxlength="5000" spellcheck="false" autocomplete="off" placeholder="Remove names, codes and account details first."></textarea>
+<div class="line"><button id="selection" hidden>Use selected text</button><button id="erase">Clear</button></div>
+<button class="primary" id="readMessage">Check wording</button></section>
+<div id="notice" role="alert"></div><div id="analysis" aria-live="polite" hidden></div>
+<p class="caption">Scan content stays on this device. Reports use hashed matches. Some scams can go undetected.</p></aside><details><summary>What should I look for?</summary><p>Repeated missing orders and denied refunds matter more than a single sizing complaint. Compare the advertised stars with what buyers actually wrote. A sales counter or polished picture is easy to display and difficult to verify.</p></details></div>
+</main></body></html>

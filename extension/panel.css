@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+.shield{font:16px/1.5 "Segoe UI",Arial,sans-serif;color:#f5fafa;background:#092f22;padding:23px;border-radius:18px;overflow-wrap:anywhere;text-align:left}
+.shield .brand{display:flex;align-items:center;gap:9px;font-size:19px;font-weight:700;letter-spacing:-.4px}
+.shield svg{width:27px;height:28px;color:#9eefbb;fill:none;stroke:currentColor;stroke-width:2}
+.shield p{font:inherit;color:#d3e0e4;margin:11px 0}
+.shield .caption{font-size:14px;color:#b6cdd4}
+.shield .switch{display:flex;gap:4px;padding:4px;background:#041e15;border-radius:10px;margin:17px 0}
+.shield button{cursor:pointer;min-height:44px;background:none;border:none;font:600 15px/1.25 "Segoe UI",Arial,sans-serif;color:#bbd2d8;padding:10px;border-radius:8px}
+.shield button:hover{color:white;text-decoration:underline}
+.shield button:focus-visible,.shield textarea:focus-visible{outline:3px solid #f6cc84;outline-offset:2px}
+.shield .switch button{flex:1}
+.shield button[aria-pressed=true]{background:#20573e;color:white}
+.shield .primary{background:#a0efbd;color:#09251f;width:100%;font-size:17px;min-height:50px}
+.shield .primary:hover{background:#98ffdc;color:#09251f}
+.shield textarea{border:1px solid #63808a;background:#061e16;color:white;width:100%;font:16px/1.4 inherit;font-family:inherit;font-size:16px;border-radius:8px;padding:10px;margin:8px 0;resize:vertical;min-height:90px}
+.shield .line,.shield .signal{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.shield .signal{border-bottom:1px solid #3d555e;padding:9px 0}
+.shield .signal b{color:#ffe0a5;white-space:nowrap}
+.shield h3{font-size:25px;line-height:1.25;margin:18px 0 6px;color:#bcf6cf}
+.shield h3.risk{color:#ffb59b}
+.shield ul{padding-left:20px}
+.shield li{margin:10px 0;color:#e4eef2}
+.shield .next{border-left:3px solid #9eefbb;padding-left:10px;font-weight:600;color:white}
+.shield #notice{color:#ffdfab}
+.shield #openDemo{padding:0;color:#9eefbb}
+body.popup{margin:0;width:398px;background:#092f22}
+.popup .shield{border-radius:0}
+
+.shield h3.risk,.shield #notice:not(:empty){color:white;background:#761533;padding:10px 12px;border-radius:9px}
+.shield .signal b{color:#fff;background:#81173a;padding:4px 10px;border-radius:6px}
+.shield .signal.lower b{background:#185939;color:#e2ffed}
+.shield .brand{font-size:20px}
+.shield .signal{border-color:#36614d}
+.shield .signal span{font-weight:500}
+.shield select{margin-top:12px}

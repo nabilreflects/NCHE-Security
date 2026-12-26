@@ -1,0 +1,6 @@
+Windows verification of NCHE Security before publication
+python -m pytest -q -s -W error --tb=short
+..Keep this window open. Press Ctrl+C to stop the local server.
+.........Synthetic Windows OCR 931.0 ms
+.............................
+40 passed in 23.64s

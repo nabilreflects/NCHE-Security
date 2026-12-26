@@ -1,0 +1,20 @@
+NCHE Security | Shopping and message prototype
+
+In desktop Chrome open chrome://extensions, enable Developer mode and choose Load unpacked. Select the folder containing manifest.json. Click NCHE Security and open the practice store. Scan using the page panel or reopen the extension on the listing. Compare all three scenarios. To try the popup on a normal HTTP page, run the Python service and visit /practice/demo.html.
+
+On an authorized product page expand the reviews first, then click Scan this page. Only recognized, rendered English review elements in the main document are sampled (up to 100, first 1,200 characters each). Repeated normalized text counts once. Missing shipments or refund problems in at least two reviews and at least a tenth of the sample, or in five reviews, trigger high concern. The sample may be biased. Ratings, sales and AI labels are unverified claims. A quality problem alone does not establish fraud. Rules can misunderstand negation, sarcasm or partial resolutions. No shopping probability has been validated.
+
+Select consented text on a web page and choose Message or call, Use selected text, Check wording. Or paste a redacted message or call transcript. No background monitoring, microphone access or inbox access. See report privacy below. Clear text after use. Treat all scores as experimental. They use a single message engine. The changes in percentage points compare the estimate with each individual signal removed. No detection guarantee.
+
+Synthetic shop, AI-generated shoe illustration and local examples created for this project. Message model adapted from project examples and Indian Scam SMS (synthetic, audited), Ridham115, https://huggingface.co/datasets/Ridham115/indian-scam-sms-synthetic-audited under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Normalized, masked, deduplicated, partitioned, trained and exported as portable weights.
+
+
+## Report history
+
+After installing requirements, run python local_demo.py from the source directory to start the offline practice service at http://127.0.0.1:8765/practice/demo.html. This mode disables external lookups. Open Scan this page, then File a report. Choose a category and outcome. Submit again to update the same category on the same browser. The sample store isolates each scenario and shows clearly marked examples. It cannot take payments.
+
+The website uses POST /community for the last 30 days (up to 100 recent records). The extension and downloaded HTML default to browser-local history. To share the website database, start that local service and choose Connect to local report service in the extension. Chrome permission covers loopback HTTP, with extension connection policy limited to port 8765. Connecting switches history sources without migrating offline entries. Different servers have separate databases. There is no public deployment.
+
+Listings match by host, path and nontracking query parameters. The same domain can have unrelated sellers. Different URLs may miss a match and a reused listing can conflate sellers. Select a message platform to match normalized wording within that platform. The community endpoint receives SHA-256 match hashes, a random browser identifier and structured choices. It stores a salted identifier, match hash, category, status and timestamp. Low-entropy hashes may be guessable. The main scanner separately receives the submitted contents to run its existing checks.
+
+Community reports are unverified observations. The same browser can submit different issues. A browser ID is not a verified identity. Clearing storage can reset it. These reports never raise the automated scam probability, activate campaign status, send alerts or release funds. The authenticated reporting and appeal APIs remain separate. Do not expose the demo publicly without authentication, moderation, retention controls and abuse testing.

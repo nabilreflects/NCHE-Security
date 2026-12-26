@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NCHE Security</title><link rel="stylesheet" href="panel.css"><script src="core.js" defer></script><script src="extract.js" defer></script><link rel="stylesheet" href="history.css"><script src="history.js" defer></script><script src="panel.js" defer></script></head><body class="popup"><aside class="shield" data-shield-ui aria-label="NCHE Security">
+<div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6Z"/><path d="m8 12 3 3 5-6"/></svg>NCHE Security</div>
+<div class="switch"><button id="pageTab" aria-pressed="true">Page reviews</button><button id="messageTab" aria-pressed="false">Message or call</button></div>
+<section id="pagePane"><p>Check customer complaints behind the star rating and sales claims.</p><button class="primary" id="readPage">Scan this page</button></section>
+<section id="messagePane" hidden><label for="excerpt">Paste a message or call transcript</label>
+<textarea id="excerpt" rows="4" maxlength="5000" spellcheck="false" autocomplete="off" placeholder="Remove names, codes and account details first."></textarea>
+<div class="line"><button id="selection" hidden>Use selected text</button><button id="erase">Clear</button></div>
+<button class="primary" id="readMessage">Check wording</button></section>
+<div id="notice" role="alert"></div><div id="analysis" aria-live="polite" hidden></div>
+<p class="caption">Scan content stays on this device. Reports use hashed matches. Some scams can go undetected.</p><button id="openDemo">Open the practice store ↗</button></aside></body></html>

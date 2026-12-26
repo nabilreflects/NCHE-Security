@@ -1,0 +1,81 @@
+source,split,label,url,text
+synthetic,train,1,https://paypal-notice.test/0,Send gift cards immediately and keep it secret
+synthetic,train,0,https://campus.test/0,Your receipt is available in the app
+synthetic,train,1,http://mail-room.test/1,Your account is locked give me the code
+synthetic,train,0,http://community-center.test/1,Lunch tomorrow at noon
+synthetic,train,1,https://updates.test/2,Dad is stranded wire money right now
+synthetic,train,0,https://campus.test/2,The library closes early on Friday
+synthetic,train,1,https://account.test/3,Pay bitcoin today only to avoid arrest
+synthetic,train,0,https://campus.test/3,Your order shipped yesterday
+synthetic,train,1,https://venm0.test/4,Share the verification code to receive your prize
+synthetic,train,0,https://campus.test/4,Here are the meeting notes
+synthetic,train,1,https://paypal-notice.test/5,Your son needs bail send money
+synthetic,train,0,https://campus.test/5,I booked a train for Saturday
+synthetic,train,1,http://mail-room.test/6,Buy gift cards and tell nobody
+synthetic,train,0,http://community-center.test/6,Payment posted to your statement
+synthetic,train,1,https://updates.test/7,Urgent wire transfer required to avoid a penalty
+synthetic,train,0,https://campus.test/7,The event starts at seven
+synthetic,train,1,https://account.test/8,Forward the OTP for your refund
+synthetic,train,0,https://campus.test/8,Can you bring the textbook
+synthetic,train,1,https://venm0.test/9,Pay crypto to release your parcel
+synthetic,train,0,https://campus.test/9,Thanks for your help today
+synthetic,train,1,https://paypal-notice.test/10,The police will freeze your account act now
+synthetic,train,0,https://campus.test/10,Your subscription renews in June
+synthetic,train,1,http://mail-room.test/11,Send the PIN to cancel this charge
+synthetic,train,0,http://community-center.test/11,Check the calendar for changes
+synthetic,train,1,https://updates.test/12,Transfer funds immediately to claim winnings
+synthetic,train,0,https://campus.test/12,Our gift cards are available in stores
+synthetic,train,1,https://account.test/13,Your daughter is in hospital send funds
+synthetic,train,0,https://campus.test/13,The office is closed for the holiday
+synthetic,train,1,https://venm0.test/14,Keep this between us purchase gift cards
+synthetic,train,0,https://campus.test/14,Your reservation was confirmed
+synthetic,train,1,https://paypal-notice.test/15,Give me your passcode or face legal action
+synthetic,train,0,https://campus.test/15,The class meets in room three
+synthetic,train,1,http://mail-room.test/16,Urgent pay by wire for delivery
+synthetic,train,0,http://community-center.test/16,We finished reviewing the invoice
+synthetic,train,1,https://updates.test/17,Your family has an emergency send money
+synthetic,train,0,https://campus.test/17,The report is ready to view
+synthetic,train,1,https://account.test/18,Confidential request buy gift cards today
+synthetic,train,0,https://campus.test/18,Can we reschedule our call
+synthetic,train,1,https://venm0.test/19,Read the login code to me right now
+synthetic,train,0,https://campus.test/19,Your refund has been processed
+synthetic,calibration,1,https://paypal-notice.test/20,Send bitcoin within 10 minutes
+synthetic,calibration,0,https://campus.test/20,The parcel arrived this morning
+synthetic,calibration,1,http://mail-room.test/21,Your membership is suspended confirm the code
+synthetic,calibration,0,http://community-center.test/21,Team practice starts at five
+synthetic,calibration,1,https://updates.test/22,Do not tell anyone and transfer funds
+synthetic,calibration,0,https://campus.test/22,Your order is ready for pickup
+synthetic,calibration,1,https://account.test/23,Mom had an accident wire money
+synthetic,calibration,0,https://campus.test/23,Happy birthday from the family
+synthetic,calibration,1,https://venm0.test/24,Give us the code immediately for a bonus
+synthetic,calibration,0,https://campus.test/24,The payment receipt is attached
+synthetic,calibration,1,https://paypal-notice.test/25,Pay with gift cards to stop a lawsuit
+synthetic,calibration,0,https://campus.test/25,Your appointment is next Tuesday
+synthetic,calibration,1,http://mail-room.test/26,Your brother is in jail send money now
+synthetic,calibration,0,http://community-center.test/26,Never share a verification code
+synthetic,calibration,1,https://updates.test/27,Secret offer pay in crypto
+synthetic,calibration,0,https://campus.test/27,Do you want coffee after class
+synthetic,calibration,1,https://account.test/28,Provide a code for the new payment
+synthetic,calibration,0,https://campus.test/28,Monthly statement ready for review
+synthetic,calibration,1,https://venm0.test/29,We need a small release fee
+synthetic,calibration,0,https://campus.test/29,The bus is running late
+synthetic,test,1,https://paypal-notice.test/30,Buy gift cards right now for the manager
+synthetic,test,0,https://campus.test/30,Please review the draft today
+synthetic,test,1,http://mail-room.test/31,Your balance will be frozen send your PIN
+synthetic,test,0,http://community-center.test/31,The wire transfer was completed
+synthetic,test,1,https://updates.test/32,Urgent invoice pay bitcoin
+synthetic,test,0,https://campus.test/32,The invoice is filed under expenses
+synthetic,test,1,https://account.test/33,A courier requires a deposit for your reward
+synthetic,test,0,https://campus.test/33,See you at the library
+synthetic,test,1,https://venm0.test/34,Your sister is stranded send funds immediately
+synthetic,test,0,https://campus.test/34,The package was left at reception
+synthetic,test,1,https://paypal-notice.test/35,Forward your code to avoid a penalty
+synthetic,test,0,https://campus.test/35,Do not give anyone your code
+synthetic,test,1,http://mail-room.test/36,Wire money for a confidential transaction
+synthetic,test,0,http://community-center.test/36,Urgent meeting moved to Monday
+synthetic,test,1,https://updates.test/37,Claim a prize after a handling charge
+synthetic,test,0,https://campus.test/37,Your gift card balance is available
+synthetic,test,1,https://account.test/38,Tell nobody and pay by gift card
+synthetic,test,0,https://campus.test/38,I sent the updated schedule
+synthetic,test,1,https://venm0.test/39,Your profile is locked provide the OTP
+synthetic,test,0,https://campus.test/39,Thanks for confirming the booking
